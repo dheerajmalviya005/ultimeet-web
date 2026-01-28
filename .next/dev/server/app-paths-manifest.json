@@ -1,0 +1,9 @@
+{
+  "/[lang]/(auth)/login/page": "app/[lang]/(auth)/login/page.js",
+  "/[lang]/MarketWaveGraph/page": "app/[lang]/MarketWaveGraph/page.js",
+  "/[lang]/dashboard/page": "app/[lang]/dashboard/page.js",
+  "/[lang]/getstarted/page": "app/[lang]/getstarted/page.js",
+  "/[lang]/integration/page": "app/[lang]/integration/page.js",
+  "/[lang]/page": "app/[lang]/page.js",
+  "/_not-found/page": "app/_not-found/page.js"
+}

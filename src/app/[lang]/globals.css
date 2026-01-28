@@ -1,0 +1,48 @@
+
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* Center card fade-in */
+@keyframes popIn {
+  0% { opacity: 0; transform: translateY(10px) scale(0.98); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+.pop-in {
+  animation: popIn 700ms ease-out both;
+}
+
+/* ✅ Icons: top -> bottom continuous fall */
+@keyframes fallDown {
+  0% { transform: translateY(-120vh) rotate(var(--r)); opacity: 0; }
+  8% { opacity: 1; }
+  92% { opacity: 1; }
+  100% { transform: translateY(120vh) rotate(var(--r)); opacity: 0; }
+}
+
+.fall {
+  animation-name: fallDown;
+  animation-duration: var(--dur, 9s);
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+/* tiny side drift for natural feel */
+@keyframes sideDrift {
+  0% { transform: translateX(0px); }
+  50% { transform: translateX(14px); }
+  100% { transform: translateX(0px); }
+}
+.drift {
+  animation: sideDrift var(--driftDur, 5.5s) ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+}

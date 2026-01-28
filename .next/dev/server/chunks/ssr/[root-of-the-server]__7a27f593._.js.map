@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///home/pride/Downloads/ultimeet.v2/src/app/messages/page.jsx"],"sourcesContent":["import React from \"react\";\n\nexport default function MessagesPage() {\n  return (\n    <div className=\"bg-white rounded-xl border border-black/5 p-6\">\n        <div className=\"text-xl font-semibold\">Messages</div>\n        <div className=\"text-sm text-black/60 mt-1\">Upcoming…</div>\n      </div>\n  );\n}\n"],"names":[],"mappings":";;;;;AAAA;;;AAEe,SAAS;IACtB,qBACE,6QAAC;QAAI,WAAU;;0BACX,6QAAC;gBAAI,WAAU;0BAAwB;;;;;;0BACvC,6QAAC;gBAAI,WAAU;0BAA6B;;;;;;;;;;;;AAGpD"}}]
+}

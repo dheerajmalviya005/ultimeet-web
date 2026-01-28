@@ -1,0 +1,85 @@
+{
+    "sidebar": {
+        "title": "Menu",
+        "items": {
+            "dashboard": "Dashboard",
+            "Projects": "Projects",
+            "Messages": "Messages",
+            "Settings": "Settings",
+            "Logout": "Logout"
+        }
+    },
+    "topbar": {
+        "ar": "AR",
+        "en": "EN",
+        "refresh": "Refresh",
+        "updated": "Updated",
+        "today": "Today",
+        "availableForWork": "Available for work"
+    },
+    "dashboard": {
+        "AskNovaAnything": "Ask Nova anything",
+        "SuggestionsonwhattoaskNova": "Suggestions on what to ask Nova",
+        "Decisionstoconsiderthisweek": "Decisions to consider this week",
+        "askAi": {
+            "suggestion1": "What can I ask you to do?",
+            "suggestion2": "Which one of my projects is performing the best?",
+            "suggestion3": "What projects should I be concerned about right now?",
+            "placeholder": "Ask me anything about your projec   ts",
+            "thinking": "Thinking…",
+            "send": "Send",
+            "fallbackAnswer": "Sorry, I couldn't find an answer.",
+            "error": "Something went wrong."
+        },
+        "decisions": {
+            "items": [
+                {
+                    "title": "Security Timing",
+                    "desc": "Do we need to involve security earlier in mid-market deals to prevent late-stage stalls?",
+                    "no": "01"
+                },
+                {
+                    "title": "Security Timing",
+                    "desc": "Do we need to involve security earlier in mid-market deals to prevent late-stage stalls?",
+                    "no": "02"
+                }
+            ]
+        }
+    },
+    "auth": {
+        "unlockTitle": "Unlock the power of efficient meeting management",
+        "unlockSubtitle": "We revolutionize your organization's decisions, productivity, and revenue with UltiMeeT, our AI-powered meeting management platform",
+        "welcomeBack": "Welcome Back 👋",
+        "registerYourself": "Register Yourself 📝",
+        "tagline": "Experience a new level of productivity and efficiency",
+        "email": "Email",
+        "emailPlaceholder": "Enter your email",
+        "password": "Password",
+        "passwordPlaceholder": "Enter your password",
+        "forgotPassword": "Forgot password?",
+        "login": "Log In",
+        "or": "Or",
+        "signInWithMicrosoft": "Sign in with Microsoft",
+        "dontHaveAccount": "Don't have an account?",
+        "signup": "Sign up",
+        "alreadyHaveAccount": "Already have an account?",
+        "invalidCredentials": "Invalid email or password",
+        "loginFailed": "Login failed"
+    },
+    "mindMap": {
+        "title": "The Intelligence Graph",
+        "subtitle": "Turning fragmented communication into a coherent, actionable map.",
+        "searchPlaceholder": "Search..."
+    },
+    "integration": {
+        "skipForNow": "Skip for now",
+        "titleLine1": "Pick your apps.",
+        "titleLine2": "I’ll sync them.",
+        "syncButton": "Sync Apps"
+    },
+    "getstarted": {
+        "title1": "Your day just got",
+        "title2": "SIMPLER.",
+        "cta": " Get Started"
+    }
+}
